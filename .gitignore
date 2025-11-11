@@ -1,0 +1,49 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+*.pyc
+*.pyo
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments
+.venv
+venv/
+env/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Test and temporary files
+test_*.jpg
+test_*.py
+*.tmp
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit cache
+.streamlit/
+*.streamlitignore
+
+# OS-specific
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# MCP/Claude-related
+mcp_config.json
+mcp_test.jpg
+mcp_tool_test.jpg
